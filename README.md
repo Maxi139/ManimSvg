@@ -6,12 +6,15 @@ An animation generator using manim on Mac. It is build by me with a lot of help 
 
 Run this:
 
+```
 chmod +x build_app.sh
 ./build_app.sh
-
+```
 
 # How To Run?
 Enter this into your terminal to install dependencies:
 
+```
 chmod +x setup_manim_app.sh
 ./setop_manim_app.sh
+```
